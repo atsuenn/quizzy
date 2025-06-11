@@ -1,0 +1,64 @@
+body {
+    margin: 1rem;
+    padding: 0;
+    font-family: "Public Sans";
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+.content {
+    padding: 2rem;
+    max-width: 50rem;
+    margin: 0 auto;
+    border-radius: 1rem;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+}
+
+.card {
+    padding: 1.25rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    color: black;
+}
+
+.button {
+    background-color: #e0e0e0;
+    color: #333;
+    border: none;
+    border-radius: 0.3rem;
+    font-size: 0.9rem;
+    padding: 0.65rem 0.5rem;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    margin-right: 0.5rem;
+}
+
+.button:hover {
+    background-color: #d5d5d5;
+    transition: all 0.3s ease;
+}
+
+.button:focus {
+    background-color: #c0c0c0;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 0 , 0, 0.2);
+}
+
+#error {
+    color: red;
+    padding-left: 1rem;
+    display: none;
+}
+
+#timer {
+    min-width: 60px; 
+    display: inline-block;
+    gap: 1rem;
+}
